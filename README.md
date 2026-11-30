@@ -6,7 +6,7 @@ This project was created as a Tanstack Query demo to show basic usecases for wor
 
 To run this project you need the following software installed.
 
-- [Node 24](https://nodejs.org/en/download) ([nvm](https://github.com/nvm-sh/nvm) or [fnm](https://github.com/Schniz/fnm) is recomended)
+- [Node 26](https://nodejs.org/en/download) ([nvm](https://github.com/nvm-sh/nvm) or [fnm](https://github.com/Schniz/fnm) is recomended)
 - [pnpm](https://pnpm.io/)
 
 ## Technologies used
